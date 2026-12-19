@@ -9,7 +9,7 @@ tags:
   - thermodynamics
   - engineering education
 authors:
-  - name: Falguni Tripathi  # TODO: confirm full name as it should appear
+  - name: Falguni Tripathi
     orcid: 0009-0001-8169-1266
     affiliation: 1
 affiliations:
