@@ -13,6 +13,10 @@ link — no backend to keep alive.
 engineering package inside — `aeropropsim/` — kept its original name,
 since that's internal plumbing rather than anything a visitor sees.)*
 
+**License:** MIT (see [LICENSE](LICENSE)). **Found a bug or a physics
+error?** See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report it,
+ask for help, or contribute code.
+
 ## Repository layout
 
 ```

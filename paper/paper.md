@@ -1,0 +1,144 @@
+---
+title: 'ThrustForge: an interactive, browser-based gas-turbine cycle solver for teaching jet propulsion'
+tags:
+  - JavaScript
+  - Python
+  - React
+  - jet propulsion
+  - gas turbines
+  - thermodynamics
+  - engineering education
+authors:
+  - name: Falguni Tripathi  # TODO: confirm full name as it should appear
+    orcid: 0000-0000-0000-0000  # TODO: add your ORCID (free at orcid.org)
+    affiliation: 1
+affiliations:
+  - name: TODO Department, TODO Institute, City, India
+    index: 1
+date: 19 December 2026
+bibliography: paper.bib
+---
+
+# Summary
+
+ThrustForge is an open-source, interactive website that solves the
+design-point thermodynamic cycle of air-breathing jet engines in the
+browser. A student picks an engine, a flight condition and component
+parameters such as compressor pressure ratio, turbine inlet temperature
+and component efficiencies, and the whole cycle re-solves instantly:
+stagnation temperature and pressure at every station, fuel-air ratio,
+thrust, thrust-specific fuel consumption (TSFC), and thermal, propulsive
+and overall efficiencies. Every displayed number can be clicked to show
+the formula that produced it, with the values substituted, in the style
+of a textbook worked solution.
+
+The site covers eight engine families: turbojet, turboprop, turboshaft,
+turbofan, propfan, turboramjet, ramjet and scramjet. It also offers
+variants that are usually only described in words in lecture notes: an
+afterburner, a two-spool turbojet, and mixed-flow, geared and
+three-spool turbofans. It is a static site with no server, so it runs on
+any device with a web browser and costs nothing to host or use. It is
+live at <https://falgunitripathi.github.io/thrustforge/>.
+
+# Statement of Need
+
+Gas-turbine cycle analysis is a core topic in undergraduate mechanical
+and aerospace engineering courses. Students usually meet it through
+long, hand-calculated worked examples [@ganesan2010; @saravanamuttoo2017;
+@mattingly2006]. Each example fixes one set of inputs, so a student
+rarely sees how the answer *changes* when a parameter changes, for
+example why raising the bypass ratio lowers TSFC, or at what flight Mach
+number a ramjet overtakes a turbojet. Repeating a full calculation by
+hand for each "what if" takes too long to build that intuition.
+
+Existing tools leave a gap for this audience. Professional
+cycle-analysis programs such as GasTurb [@kurzke_gasturb] are powerful
+but commercial, and they are built for engineers who already know the
+subject. Free educational simulators such as NASA's EngineSim
+[@nasa_enginesim] are approachable but cover fewer engine types and do
+not show the formula behind each number. ThrustForge aims to sit between
+the two. It is free and open, it covers the full range of engines in a
+typical B.Tech propulsion syllabus, and it keeps the calculation
+transparent, so a student can check any value against their own notes.
+
+ThrustForge is meant to be used alongside a lecture course: by
+instructors to demonstrate trends live in class, and by students to
+check homework answers and explore parameter effects on their own.
+
+# Features and use in teaching
+
+- **Clickable formulas.** Each result opens a panel with the governing
+  equation, the substituted values and a plain-language explanation.
+- **Station-by-station engine diagram.** An expandable diagram labels
+  each station as a numbered step, linking the schematic to the
+  numbers.
+- **Comparisons.** Students can compare two engines at the same flight
+  condition, compare fuels, and view a "Which engine wins?" chart of
+  TSFC against flight Mach number that shows each engine's natural speed
+  range.
+- **Parameter sweeps and saved configurations** for every engine, so a
+  trend can be plotted rather than calculated point by point.
+- **Real-engine presets.** Approximate published figures for engines
+  such as the CFM56, T56, J79, J58 and Olympus 593 can be loaded so
+  students can compare the simplified model with real hardware and
+  discuss why the two differ.
+- **Guided tour and challenges.** A short first-visit tour explains the
+  page, and seven "try this" challenges set open-ended tasks, such as
+  bringing turbofan TSFC below a target value.
+- **Shareable links.** Every configuration is stored in the URL, so an
+  instructor can send a class a link to an exact starting point.
+
+<!-- TODO (required by JOSE): describe real experience of use in
+teaching or learning. ThrustForge launched publicly on 29 October 2026
+with a call for feedback. Add here, honestly, any use so far: e.g. a
+professor or class that tried it, visitor numbers, feedback received and
+what was changed as a result. If there is none yet, say how it is
+intended to be used and remove this comment. -->
+
+# Implementation and verification
+
+The physics was first written as a Python package with an automated
+pytest suite of 125 tests, then ported module by module to JavaScript so
+the website needs no server. The site is built with React and Vite and
+deployed to GitHub Pages by GitHub Actions. To stop the two
+implementations drifting apart, a parity script runs a set of engine
+configurations through both and compares every intermediate and final
+value to a relative tolerance of 10^-9^.
+
+Formulas follow standard undergraduate references, chiefly Ganesan's
+*Gas Turbines* [@ganesan2010] and the NPTEL course *Introduction to
+Airbreathing Propulsion* [@de_nptel]. For an external check, the solver
+reproduces Worked Example 7.5 of Ganesan [@ganesan2010], a complete
+single-spool turbojet design point, matching the published station
+values, thrust and specific fuel consumption to within rounding.
+Comparing the two sources also exposed places where textbooks use
+different but legitimate conventions, for instance for intake
+efficiency and choked-nozzle exit temperature. ThrustForge implements
+both conventions and documents which one is the default and why, which
+is itself a useful discussion point for students.
+
+The model is deliberately limited to what an undergraduate course
+covers: single design-point analysis with constant gas properties in
+the cold and hot sections, and the ISA troposphere. Reheat, regenerative
+and intercooled cycles and turbine blade cooling are left out so as not
+to overload a first course.
+
+# Story of the project
+
+ThrustForge began in September 2026 as a student's attempt to make the
+long turbojet worked examples from a propulsion course interactive. It
+grew one engine at a time over about seven weeks, with the interface
+repeatedly simplified after feedback, for example by removing source
+citations and developer notes that confused students and by rebuilding
+the ramjet page when its first layout proved hard to follow. After all
+eight engine families were complete, comparison tools, presets, a guided
+tour and challenges were added to make it usable without an instructor
+present. <!-- TODO: adjust to your own words; add the course or
+professor that motivated it if you wish. -->
+
+# Acknowledgements
+
+<!-- TODO: thank anyone who helped, e.g. your professor or testers.
+Remove this section if empty. -->
+
+# References
