@@ -13,7 +13,7 @@ authors:
     orcid: 0009-0001-8169-1266
     affiliation: 1
 affiliations:
-  - name: TODO Department, TODO Institute, City, India
+  - name: School of Mechanical Engineering, Lovely Professional University, Jalandhar, Punjab, India
     index: 1
 date: 19 December 2026
 bibliography: paper.bib
