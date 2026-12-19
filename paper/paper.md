@@ -88,12 +88,14 @@ check homework answers and explore parameter effects on their own.
 - **Shareable links.** Every configuration is stored in the URL, so an
   instructor can send a class a link to an exact starting point.
 
-<!-- TODO (required by JOSE): describe real experience of use in
-teaching or learning. ThrustForge launched publicly on 29 October 2026
-with a call for feedback. Add here, honestly, any use so far: e.g. a
-professor or class that tried it, visitor numbers, feedback received and
-what was changed as a result. If there is none yet, say how it is
-intended to be used and remove this comment. -->
+ThrustForge was released publicly in October 2026 and announced with an
+open call for bug reports and physics feedback. Early visitors have come
+mainly from India, and about half have used it on a phone, which
+supports the decision to make every page work on small screens. It has
+not yet been used in a structured classroom setting. The author plans to
+trial it in an undergraduate propulsion course, and the shareable links,
+guided tour and challenges were designed so that it works both for
+in-class demonstration and for self-study.
 
 # Implementation and verification
 
