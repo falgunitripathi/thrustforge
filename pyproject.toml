@@ -7,6 +7,7 @@ name = "aeropropsim"
 version = "0.1.0"
 description = "Interactive multi-stage gas-turbine (turbojet) performance simulator — Phase 1 engineering core"
 authors = [{ name = "Falguni Tripathi" }]
+license = { text = "MIT" }
 requires-python = ">=3.9"
 readme = "README.md"
 
