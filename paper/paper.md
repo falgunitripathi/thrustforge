@@ -141,8 +141,9 @@ undergraduate. Gas-turbine numericals often run to two or three pages,
 and keeping track of which formula applies at which engine station was
 a constant source of confusion. A worked example also gives only one
 answer: it never shows how the whole cycle responds when a single input
-changes. Work began in August 2026 with the aim of building an
-interactive solver for one engine, the turbojet. The first version had
+changes. The project was planned in August 2026, and coding began in
+September with the aim of building an interactive solver for one
+engine, the turbojet. The first version had
 no diagram or visual aids, only numbers. Building it proved so enjoyable
 that the scope grew one engine at a time to all eight families, with
 spool and flow variants, an afterburner, and an engine diagram that
