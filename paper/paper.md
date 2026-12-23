@@ -145,7 +145,8 @@ for the software and the paper.
 
 # Acknowledgements
 
-<!-- TODO: thank anyone who helped, e.g. your professor or testers.
-Remove this section if empty. -->
+The author thanks Dr. Amit Thakur, School of Mechanical Engineering,
+Lovely Professional University, for his guidance during the preparation
+of this paper.
 
 # References
