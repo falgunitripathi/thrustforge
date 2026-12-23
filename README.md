@@ -61,7 +61,7 @@ web/              The website (Vite + React)
   src/components/ The interface
   scripts/        Python↔JavaScript parity check
 aeropropsim/      The same solver in Python (the original, tested core)
-tests/            pytest suite for the Python core (125 tests)
+tests/            pytest suite for the Python core (166 tests)
 examples/         A runnable Python worked example
 scripts/          Helpers that dump Python results for the parity check
 reference/        Notes on the formulas used for each engine
@@ -89,7 +89,7 @@ Requires Python 3.9 or newer.
 
 ```bash
 pip install -e ".[dev]"
-pytest -q                                  # run the 125 tests
+pytest -q                                  # run the 166 tests
 python examples/design_point_example.py    # solve and print one turbojet design point
 ```
 

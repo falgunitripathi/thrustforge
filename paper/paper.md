@@ -93,7 +93,7 @@ undergraduate propulsion course.
 
 # Implementation and verification
 
-The physics was first written as a Python package with 125 automated
+The physics was first written as a Python package with 166 automated
 tests, then ported to JavaScript so the website needs no server. A
 parity script runs a set of engine configurations through both versions
 and compares every intermediate and final value to a relative tolerance
