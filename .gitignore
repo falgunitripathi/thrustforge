@@ -9,3 +9,4 @@ web/dist/
 # local only as working material for compiling the formula reference.
 reference_extraction/
 .venv/
+paper/paper.pdf
