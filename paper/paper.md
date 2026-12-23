@@ -70,10 +70,16 @@ check homework answers and explore parameter effects on their own.
 - **Clickable formulas.** Each result opens a panel with the governing
   equation, the substituted values and a plain-language explanation.
 - **Station-by-station engine diagram.** An expandable diagram labels
-  each station as a numbered step, linking the schematic to the
-  numbers.
+  each station as a numbered step and redraws when the student changes
+  the layout, for example from an axial to a centrifugal compressor.
+  Station tables and plots show how stagnation temperature and pressure
+  change through the engine.
+- **Built-in theory.** Clicking a term opens a plain-language
+  explanation, and each engine has a short introduction with examples of
+  where it is used.
 - **Comparisons.** Students can compare two engines at the same flight
-  condition, compare fuels, and view a "Which engine wins?" chart of
+  condition, compare fuels (including a custom heating value for a new
+  fuel), and view a "Which engine wins?" chart of
   TSFC against flight Mach number that shows each engine's natural speed
   range.
 - **Parameter sweeps and saved configurations** for every engine, so a
@@ -87,6 +93,9 @@ check homework answers and explore parameter effects on their own.
   bringing turbofan TSFC below a target value.
 - **Shareable links.** Every configuration is stored in the URL, so an
   instructor can send a class a link to an exact starting point.
+- **Downloads.** Students can download a report of their configuration
+  and a formula sheet listing every equation that engine uses, for
+  revision or for checking hand calculations.
 
 ThrustForge was released publicly in October 2026 and announced with an
 open call for bug reports and physics feedback. Early visitors have come
@@ -127,16 +136,20 @@ to overload a first course.
 
 # Story of the project
 
-ThrustForge began in September 2026 as a student's attempt to make the
-long turbojet worked examples from a propulsion course interactive. It
-grew one engine at a time over about seven weeks, with the interface
-repeatedly simplified after feedback, for example by removing source
-citations and developer notes that confused students and by rebuilding
-the ramjet page when its first layout proved hard to follow. After all
-eight engine families were complete, comparison tools, presets, a guided
-tour and challenges were added to make it usable without an instructor
-present. <!-- TODO: adjust to your own words; add the course or
-professor that motivated it if you wish. -->
+The idea for ThrustForge came from the author's own experience as an
+undergraduate. Gas-turbine numericals often run to two or three pages,
+and keeping track of which formula applies at which engine station was
+a constant source of confusion. A worked example also gives only one
+answer: it never shows how the whole cycle responds when a single input
+changes. Work began in August 2026 with the aim of building an
+interactive solver for one engine, the turbojet. The first version had
+no diagram or visual aids, only numbers. Building it proved so enjoyable
+that the scope grew one engine at a time to all eight families, with
+spool and flow variants, an afterburner, and an engine diagram that
+redraws with every choice. Later additions, such as built-in theory,
+engine introductions with real-world examples, a guided tour and
+challenges, were aimed at newcomers who may never have studied a jet
+engine before. The complete version was released in October 2026.
 
 # Acknowledgements
 
