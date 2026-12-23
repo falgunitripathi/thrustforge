@@ -152,6 +152,19 @@ engine introductions with real-world examples, a guided tour and
 challenges, were aimed at newcomers who may never have studied a jet
 engine before. The complete version was released in October 2026.
 
+# AI usage disclosure
+
+Generative AI was used in developing this software and in preparing
+this paper. Most of the source code, including the Python solver, its
+JavaScript port and the website, was written with the help of Claude
+Code (Anthropic), working under the author's direction. The author chose
+the scope and features, decided which formulas and references to follow,
+tested the site, and checked results against published textbook
+examples, which the automated tests confirm. This paper was drafted with
+the same assistant from the author's own notes and narration, then
+reviewed and edited by the author. The author takes full responsibility
+for the software and the paper.
+
 # Acknowledgements
 
 <!-- TODO: thank anyone who helped, e.g. your professor or testers.
